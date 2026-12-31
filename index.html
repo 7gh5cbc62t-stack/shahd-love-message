@@ -1,37 +1,132 @@
-<div id="password-screen">
+    <img src="https://i.ibb.co/gFVQtvNS/10-C7-EC61-B2-A1-41-D1-BABE-8-F35-DA1-ADF9-D.jpg" alt="Our sweetest morning">
 
-  <h2>For My Love ❤️</h2>
+    <p>أحلى مورنينج في السنة😘❤️❤️</p>
 
-  <p>Enter our special date to unlock your surprise</p>
-
-  <input
-
-    type="password"
-
-    id="password-input"
-
-    placeholder="Our special date"
-
-    inputmode="numeric"
-
-  >
-
-  <button onclick="checkPassword()">Unlock ❤️</button>
-
-  <p id="error-message"></p>
+  </div>
 
 </div>
 
-<div class="page">
-
-  <div class="intro">
-
-    <p class="small-title">A NEW YEAR WITH YOU</p>
-
-    <p class="special-title">Another year, still you❣️</p>
-
-    <h1>To My Forever Love ❣️</h1>
-
-    <p>There's something special for you...</p>
+    </div>
 
   </div>
+
+</div>
+<style>
+  
+  font-size: 29px;
+
+  font-weight: bold;
+
+  margin: 15px 0;
+
+}
+
+.intro h1 {
+
+  font-family: 'Playfair Display', serif;
+
+  font-size: 23px;
+
+}
+
+.intro > p:last-child {
+
+  color: #98717e;
+
+}
+
+.envelope {
+
+  position: relative;
+
+  width: 270px;
+
+  height: 175px;
+
+  margin: 65px auto 20px;
+  }
+
+.special-title {
+
+  font-family: 'Playfair Display', serif;
+
+  color: #701f39;
+
+  font-size: 29px;
+
+  font-weight: bold;
+
+  margin: 15px 0;
+
+}
+
+.intro h1 {
+
+  font-family: 'Playfair Display', serif;
+
+  font-size: 23px;
+  .photo-card:last-child {
+
+  grid-column: 1 / -1;
+
+}
+
+@media (max-width: 400px) {
+
+  .photo-grid {
+
+    gap: 12px;
+
+  }
+
+  .photo-card {
+
+    font-size: 12px;
+
+  }
+
+  .message-content {
+
+    padding: 22px 15px;
+
+  }
+
+}
+  </style>
+<script>
+      const heart = document.createElement("span");
+
+    heart.className = "heart";
+
+    heart.textContent = "♥";
+
+    heart.style.left = Math.random() * 100 + "%";
+
+    heart.style.animationDelay = Math.random() * 7 + "s";
+
+    heart.style.fontSize = (12 + Math.random() * 15) + "px";
+
+    container.appendChild(heart);
+
+  }
+
+}
+
+function openMemories() {
+
+  const gallery = document.getElementById("memories-gallery");
+
+  gallery.style.display = "block";
+
+  gallery.scrollIntoView({
+
+    behavior: "smooth",
+
+    block: "start"
+
+  });
+
+}
+  </script>
+  
+  
